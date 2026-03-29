@@ -1,0 +1,664 @@
+{
+  "site": {
+    "name": "Moss Concrete Construction",
+    "shortName": "Moss Concrete",
+    "tagline": "Tectonic elegance for driveways, foundations, patios, and architectural pours.",
+    "description": "A premium construction company website focused on refined concrete work, built around tonal brutalism, editorial spacing, and motion-rich interactions.",
+    "language": "en",
+    "themeStorageKey": "moss-concrete-theme",
+    "defaultTheme": "dark",
+    "contact": {
+      "email": "hello@mossconcreteco.com",
+      "phone": "(903) 555-0142",
+      "addressLines": ["18324 State Highway 31 E", "Tyler, TX 75705", "United States"],
+      "hours": [
+        "Mon - Fri | 7:00 AM - 5:30 PM",
+        "Sat | 8:00 AM - 2:00 PM",
+        "Sun | By appointment only"
+      ],
+      "mapsLabel": "Open in Google Maps",
+      "mapsUrl": "https://maps.app.goo.gl/4RMVJmzpo7sib8m48",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26993.30023302592!2d-95.27463592568361!3d32.253709000000015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8649cd5224115ac7%3A0x4d296f9b49825d6b!2sMoss%20Concrete%20Construction!5e0!3m2!1sen!2s!4v1774635314772!5m2!1sen!2s",
+      "mapTitle": "Moss Concrete Construction map",
+      "defaultSubject": "Inquiry from Website - {{studioName}} - {{serviceType}}",
+      "emailBodyTemplate": "Name: {{name}}%0D%0APhone: {{phone}}%0D%0AEmail: {{email}}%0D%0AService Interest: {{serviceType}}%0D%0A%0D%0AMessage:%0D%0A{{message}}"
+    },
+    "social": [
+      { "label": "Instagram", "href": "https://instagram.com/" },
+      { "label": "Facebook", "href": "https://facebook.com/" },
+      { "label": "LinkedIn", "href": "https://linkedin.com/" }
+    ],
+    "navigation": [
+      { "label": "Home", "href": "/" },
+      { "label": "Portfolio", "href": "/portfolio" },
+      { "label": "About", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Reviews", "href": "/reviews" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "ui": {
+      "openMenu": "Open navigation",
+      "closeMenu": "Close navigation",
+      "toggleTheme": "Toggle color theme",
+      "switchToDark": "Switch to dark theme",
+      "switchToLight": "Switch to light theme",
+      "closeModal": "Close modal",
+      "allFilter": "All",
+      "loadMore": "Load more reviews",
+      "viewProject": "View project",
+      "scrollPrompt": "Scroll for details",
+      "ratingLabel": "Average rating",
+      "pageLabel": "Page",
+      "footerLabel": "Built for selective clients, exacting pours, and high-performance surfaces.",
+      "errorTitle": "Something cracked.",
+      "errorBody": "Refresh the page or return home.",
+      "backHome": "Back home"
+    }
+  },
+  "seo": {
+    "titleTemplate": "%s | Moss Concrete Construction",
+    "defaultTitle": "Moss Concrete Construction",
+    "pages": {
+      "home": {
+        "title": "Architectural Concrete Company",
+        "description": "Luxury residential and commercial concrete craftsmanship in Tyler, Texas."
+      },
+      "portfolio": {
+        "title": "Portfolio",
+        "description": "Filterable portfolio of premium driveways, patios, foundations, and commercial pours."
+      },
+      "about": {
+        "title": "About",
+        "description": "Meet the artists, values, and studio story behind Moss Concrete Construction."
+      },
+      "services": {
+        "title": "Services",
+        "description": "Detailed service cards, transparent pricing, process steps, and aftercare guidance."
+      },
+      "reviews": {
+        "title": "Reviews",
+        "description": "Verified reviews, average rating summary, service filters, and masonry layout."
+      },
+      "contact": {
+        "title": "Contact",
+        "description": "Visit Moss Concrete Construction, review hours, map details, and send a prefilled email."
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Precision Concrete Construction",
+      "title": "Building Strong",
+      "accent": "Foundations",
+      "description": "We shape structural slabs, luxury driveways, and outdoor spaces with an architectural eye and field-tested discipline.",
+      "primaryCtaLabel": "View portfolio",
+      "primaryCtaHref": "/portfolio",
+      "secondaryCtaLabel": "Get in touch",
+      "secondaryCtaHref": "/contact",
+      "backgroundImage": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80",
+      "backgroundAlt": "Modern architectural home framed by long concrete planes at dusk",
+      "stats": [
+        { "value": "28+", "label": "Years on site" },
+        { "value": "640+", "label": "Projects poured" },
+        { "value": "4.9", "label": "Client rating" }
+      ]
+    },
+    "aboutPreview": {
+      "eyebrow": "Studio Story",
+      "title": "Craft led by builders who obsess over line, finish, and longevity.",
+      "body": "Our team treats each slab like architecture. Layout, drainage, reinforcement, finish, and aftercare are considered as one system.",
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Crew reviewing concrete plans at an active project site",
+      "ctaLabel": "Learn about the team",
+      "ctaHref": "/about",
+      "highlights": [
+        "Residential and commercial crews",
+        "Stamped, broom, exposed aggregate, and polished finishes",
+        "Clear communication from estimate through cure"
+      ]
+    },
+    "portfolioPreview": {
+      "eyebrow": "Signature Projects",
+      "title": "Selected pours with presence.",
+      "body": "A fast look at foundations, patios, pool decks, commercial entrances, and custom hardscape work.",
+      "ctaLabel": "Explore all work",
+      "ctaHref": "/portfolio",
+      "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Minimal concrete pool plane with crisp edges",
+      "secondaryImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+      "secondaryImageAlt": "Commercial concrete entry elevation"
+    },
+    "servicesPreview": {
+      "eyebrow": "Core Services",
+      "title": "Field-tested systems, tailored details.",
+      "body": "We deliver strong base prep, clean forms, tight finish control, and finish-specific aftercare on every service line.",
+      "ctaLabel": "See services",
+      "ctaHref": "/services"
+    },
+    "artistsHighlight": {
+      "eyebrow": "Artists Highlight",
+      "title": "Meet the craft leads behind the finish.",
+      "body": "Each artist blends site logic with aesthetic restraint so the work reads as intentional from curb to threshold.",
+      "ctaLabel": "Meet the full team",
+      "ctaHref": "/about"
+    },
+    "testimonials": {
+      "eyebrow": "Voices Of Confidence",
+      "title": "Clients remember the calm, the clarity, and the finish.",
+      "body": "From excavation through seal, we keep communication tight and expectations explicit."
+    },
+    "faqIntro": {
+      "eyebrow": "Field Notes",
+      "title": "Questions we answer before the first truck arrives.",
+      "body": "Project windows, cure timelines, joints, finish options, and maintenance planning."
+    },
+    "ctaBanner": {
+      "eyebrow": "Ready To Build",
+      "title": "Bring us the site. We will bring the structure, sequence, and polish.",
+      "body": "Send a project email with your address, service interest, and timeline.",
+      "primaryLabel": "Send project email",
+      "primaryHref": "/contact",
+      "secondaryLabel": "Review services",
+      "secondaryHref": "/services"
+    }
+  },
+  "portfolioPage": {
+    "hero": {
+      "eyebrow": "Portfolio",
+      "title": "A gallery of poured geometry, durable surfaces, and disciplined details.",
+      "body": "Filter by category, then open any project for scope, finish, and material notes.",
+      "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1400&q=80",
+      "imageAlt": "Architectural concrete driveway leading to a modern home"
+    },
+    "transformation": {
+      "eyebrow": "Transformation",
+      "title": "Beyond Repair To",
+      "accent": "Indestructible",
+      "body": "Our process focuses on deep structural reinforcement. We do not just pour concrete; we engineer surfaces that withstand heat, heavy loads, and time.",
+      "metrics": [
+        { "value": "15+", "label": "Years durability" },
+        { "value": "4K", "label": "PSI minimum" },
+        { "value": "0", "label": "Failure rate" }
+      ],
+      "image": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80",
+      "imageAlt": "Ultra-modern architectural home with seamless concrete walls",
+      "badge": "Featured Reveal"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "About",
+      "title": "We build with the mindset of a site crew and the eye of a design studio.",
+      "body": "Moss Concrete Construction grew from foundational work into a full-scope concrete practice known for crisp lines, resilient prep, and measured finishes.",
+      "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1400&q=80",
+      "imageAlt": "Concrete crew standing near forms and reinforcing steel"
+    },
+    "story": {
+      "eyebrow": "Studio Story",
+      "title": "From structural necessity to architectural feature.",
+      "body": [
+        "We started with foundations and flatwork, then expanded into decorative and custom exterior systems as homeowners and architects asked for more refined finish options.",
+        "Today our work spans private residences, hospitality, retail frontage, pool surrounds, and specialty pours that require a cleaner visual language than standard field work."
+      ],
+      "stats": [
+        { "value": "10+", "label": "Years experience" },
+        { "value": "500+", "label": "Projects poured" }
+      ],
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Construction team reviewing a large slab pour",
+      "badge": "Certified Structural Integrity"
+    },
+    "values": [
+      {
+        "title": "Prep Before Pour",
+        "body": "Subgrade, compaction, drainage, and reinforcement are treated as the real product.",
+        "icon": "layers-3"
+      },
+      {
+        "title": "Communication Without Fog",
+        "body": "Clients get sequencing clarity, realistic timing, and finish-specific expectations.",
+        "icon": "messages-square"
+      },
+      {
+        "title": "Finish With Restraint",
+        "body": "We pursue precision, not noise. Texture, joints, and seal are chosen to age well.",
+        "icon": "ruler"
+      }
+    ],
+    "founderQuote": {
+      "eyebrow": "From The Owner",
+      "quote": "We do not just pour concrete; we set the stage for your future. At Moss, our reputation is as solid as the slabs we lay.",
+      "name": "Elias Moss",
+      "role": "Founder / Structural Lead",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80",
+      "imageAlt": "Portrait of the founder against a dark backdrop"
+    },
+    "teamIntro": {
+      "eyebrow": "The Crew",
+      "title": "Expert Hands",
+      "body": "Our team blends field discipline, finish sensitivity, and engineering awareness into every placement."
+    },
+    "gallery": {
+      "eyebrow": "Studio Gallery",
+      "title": "Process moments, field textures, and finished surfaces.",
+      "images": [
+        {
+          "src": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=80",
+          "alt": "Contractor smoothing concrete during a pour"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80",
+          "alt": "Team discussing plans on-site"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=900&q=80",
+          "alt": "Concrete forms and framing on a modern build"
+        },
+        {
+          "src": "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=900&q=80",
+          "alt": "Brutalist exterior with textured concrete planes"
+        }
+      ]
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Transparent pricing bands, process stages, and aftercare that protects the finish.",
+      "body": "Each service line includes scope notes, feature highlights, process steps, and a practical maintenance plan."
+    },
+    "feature": {
+      "eyebrow": "Structural Mastery",
+      "title": "Retaining Walls And Earth Shaping",
+      "body": "We manage grade, pressure, drainage, and concrete expression together so hard-working structural elements still read as intentional architecture.",
+      "image": "https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Concrete retaining wall and stepped landscape",
+      "stats": [
+        { "value": "300+", "label": "Systems built" },
+        { "value": "0", "label": "Structural failures" }
+      ]
+    },
+    "timeline": {
+      "eyebrow": "Process Timeline",
+      "title": "One disciplined sequence from site walk to final cure.",
+      "steps": [
+        { "title": "Site Review", "body": "We assess access, grade, drainage, scope, and preferred finish language." },
+        { "title": "Estimate And Scheduling", "body": "You receive pricing, lead time, prep assumptions, and a target installation window." },
+        { "title": "Prep And Formwork", "body": "Subgrade, reinforcement, forms, and elevations are set for structural performance and appearance." },
+        { "title": "Pour And Finish", "body": "Placement, screed, float, detail, and finish timing are handled according to weather and surface spec." },
+        { "title": "Cure And Walkthrough", "body": "We review cure windows, joint behavior, sealing, and long-term care before closeout." }
+      ]
+    },
+    "aftercare": {
+      "eyebrow": "Aftercare",
+      "title": "Protection starts after the pour.",
+      "body": "Finish-specific cure times, cleaning practices, reseal intervals, and use restrictions are documented before handoff."
+    }
+  },
+  "reviewsPage": {
+    "hero": {
+      "eyebrow": "Reviews",
+      "title": "Verified praise across foundations, decorative work, and commercial surfaces.",
+      "body": "Filter by service type, read full reviews, and load more at your own pace.",
+      "image": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80",
+      "imageAlt": "Concrete architectural structure under moody skies"
+    },
+    "summary": {
+      "eyebrow": "Rating Summary",
+      "title": "A reputation built on clarity and execution."
+    },
+    "trustBadges": [
+      { "label": "Google rating", "value": "4.9/5" },
+      { "label": "Projects completed", "value": "500+" },
+      { "label": "Repeat clients", "value": "68%" },
+      { "label": "East Texas focus", "value": "Local" }
+    ],
+    "featuredReviewId": "review-3",
+    "cta": {
+      "eyebrow": "Ready To Start",
+      "title": "Join the clients who chose Moss for structural and decorative work.",
+      "body": "Bring us the scope, the timeline, and the design intent. We will bring sequence, clarity, and finish discipline.",
+      "primaryLabel": "Request consultation",
+      "primaryHref": "/contact",
+      "secondaryLabel": "Review portfolio",
+      "secondaryHref": "/portfolio"
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "eyebrow": "Let's Build It",
+      "title": "Contact",
+      "accent": "The Firm.",
+      "body": "Our foundations are unshakeable. Whether it's a structural pour or architectural finish, the path to your project starts here."
+    },
+    "visit": {
+      "eyebrow": "Studio Details",
+      "title": "Tyler, Texas base. Regional reach.",
+      "body": "Bring drawings, screenshots, inspiration, dimensions, or a rough scope. We can turn a loose brief into a structured proposal."
+    },
+    "form": {
+      "title": "Project Inquiry",
+      "submitLabel": "Send Request",
+      "fields": [
+        { "id": "name", "label": "Name", "placeholder": "Your full name", "type": "text" },
+        { "id": "phone", "label": "Phone", "placeholder": "(000) 000-0000", "type": "tel" },
+        { "id": "email", "label": "Email", "placeholder": "email@address.com", "type": "email" },
+        {
+          "id": "serviceType",
+          "label": "Project Type",
+          "placeholder": "Select Type",
+          "type": "select",
+          "options": ["Foundations", "Driveways", "Patios", "Decorative Concrete", "Commercial Flatwork", "Other / Custom"]
+        },
+        {
+          "id": "message",
+          "label": "Message",
+          "placeholder": "Tell us about the scope and timeline...",
+          "type": "textarea"
+        }
+      ]
+    },
+    "infoBlocks": [
+      {
+        "title": "Headquarters",
+        "label": "Headquarters",
+        "body": ["Tyler, Texas", "Greater East Texas Area"],
+        "icon": "map-pinned"
+      },
+      {
+        "title": "Connect",
+        "label": "Connect",
+        "body": ["(903) 555-0142", "hello@mossconcreteco.com"],
+        "note": "Call, text, or email for immediate dispatch.",
+        "icon": "messages-square"
+      },
+      {
+        "title": "Office Hours",
+        "label": "Office Hours",
+        "body": ["Mon - Fri | 7AM - 6PM", "Saturday | 8AM - 2PM", "Sunday | Closed"],
+        "icon": "clock-3"
+      }
+    ],
+    "quickActions": [
+      {
+        "title": "Direct Call",
+        "body": "Immediate project consultation with our estimators.",
+        "ctaLabel": "Dial now",
+        "href": "tel:(903)555-0142",
+        "icon": "phone"
+      },
+      {
+        "title": "Text Support",
+        "body": "Send project photos via SMS for a quick ballpark quote.",
+        "ctaLabel": "Message",
+        "href": "sms:(903)555-0142",
+        "icon": "messages-square"
+      },
+      {
+        "title": "Email PDF",
+        "body": "Send blueprints or architectural specs directly.",
+        "ctaLabel": "Email us",
+        "href": "mailto:hello@mossconcreteco.com",
+        "icon": "mail"
+      },
+      {
+        "title": "Form Submit",
+        "body": "Our structured intake for complex industrial builds.",
+        "ctaLabel": "Use form",
+        "href": "#project-inquiry",
+        "icon": "building-2"
+      }
+    ],
+    "mapCoordinateLabel": "Site Location: 32.25, -95.27",
+    "emailCtaLabel": "Get a quote",
+    "mapCtaLabel": "Open map",
+    "detailCards": [
+      { "title": "Email", "body": "Fastest path for estimates, availability, and plan attachments.", "icon": "mail" },
+      { "title": "Phone", "body": "Use for active project coordination and quick scope questions.", "icon": "phone" },
+      { "title": "Hours", "body": "Appointments outside posted hours available for larger project reviews.", "icon": "clock-3" }
+    ]
+  },
+  "footer": {
+    "newsletterTitle": "Concrete without template energy.",
+    "newsletterBody": "Edit the JSON. Replace images. Swap service bands. The whole site follows the data.",
+    "copyright": "Copyright 2026 Moss Concrete Construction. All rights reserved."
+  },
+  "artists": [
+    {
+      "name": "Elias Moss",
+      "role": "Founder / Structural Lead",
+      "bio": "Oversees foundations, large placements, and all reinforcement strategy for residential and light commercial work.",
+      "specialty": "Foundations and commercial slabs",
+      "photoUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
+      "photoAlt": "Portrait of a construction company founder in a dark jacket",
+      "social": [
+        { "label": "LinkedIn", "href": "https://linkedin.com/" }
+      ]
+    },
+    {
+      "name": "Marina Vale",
+      "role": "Decorative Finish Lead",
+      "bio": "Guides stamped patterns, surface wash timing, color choices, and seal decisions with a restrained architectural eye.",
+      "specialty": "Stamped and decorative surfaces",
+      "photoUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80",
+      "photoAlt": "Portrait of a decorative concrete specialist",
+      "social": [
+        { "label": "Instagram", "href": "https://instagram.com/" }
+      ]
+    },
+    {
+      "name": "Jordan Pike",
+      "role": "Project Sequence Manager",
+      "bio": "Coordinates site prep, crew timing, material windows, and client communication across fast-moving schedules.",
+      "specialty": "Scheduling and site logistics",
+      "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+      "photoAlt": "Portrait of a project manager with crossed arms",
+      "social": [
+        { "label": "LinkedIn", "href": "https://linkedin.com/" }
+      ]
+    }
+  ],
+  "portfolioItems": [
+    {
+      "id": "lakeside-terrace",
+      "title": "Lakeside Estate Terrace",
+      "category": "Patios",
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Large concrete terrace facing a luxury pool and lake",
+      "description": "A broad-format outdoor living terrace with precise control joints, integrated drainage, and a matte sealed finish.",
+      "details": ["1,900 sq ft", "Light sand finish", "Integrated channel drains"]
+    },
+    {
+      "id": "tyler-tech-plaza",
+      "title": "Tyler Tech Plaza",
+      "category": "Commercial",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Commercial concrete entrance with strong geometric lines",
+      "description": "High-traffic frontage and entry slab system designed for durability, accessibility, and clean sightlines.",
+      "details": ["Commercial entry", "ADA-conscious transitions", "High strength mix"]
+    },
+    {
+      "id": "monolith-drive",
+      "title": "Monolith Drive",
+      "category": "Driveways",
+      "imageUrl": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Long modern driveway cast in brushed concrete",
+      "description": "A long-form driveway with widened apron, concealed slope management, and dense broom texture.",
+      "details": ["Extra-wide approach", "Broom finish", "Truck-rated reinforcement"]
+    },
+    {
+      "id": "ridge-foundation",
+      "title": "Ridge House Foundation",
+      "category": "Foundations",
+      "imageUrl": "https://images.unsplash.com/photo-1599707254554-027aeb4deacd?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Concrete foundation and slab preparation on a hillside build",
+      "description": "A structural slab with detailed elevation control for a modern hillside residence.",
+      "details": ["Engineered slab", "Rebar grid", "Weather-managed pour"]
+    },
+    {
+      "id": "pool-plane",
+      "title": "Pool Plane",
+      "category": "Decorative",
+      "imageUrl": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Minimal pool deck with decorative concrete finish",
+      "description": "Decorative pool surround with slip-conscious texture and subtle saw-cut rhythm.",
+      "details": ["Pool deck", "Decorative scoring", "Cool-touch sealer"]
+    },
+    {
+      "id": "courtyard-grid",
+      "title": "Courtyard Grid",
+      "category": "Decorative",
+      "imageUrl": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Concrete courtyard with grid-like scoring",
+      "description": "Geometric scoring and tonal finish choices give this courtyard a quiet monolithic rhythm.",
+      "details": ["Custom scoring", "Low-sheen seal", "Architect collaboration"]
+    }
+  ],
+  "services": [
+    {
+      "id": "foundations",
+      "icon": "building-2",
+      "name": "Foundations",
+      "price": "Starting at $16 / sq ft",
+      "description": "Structural slabs and house foundations built around preparation discipline, reinforcement accuracy, and weather-aware execution.",
+      "imageUrl": "https://images.unsplash.com/photo-1599707254554-027aeb4deacd?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Structural slab preparation with rebar and formwork",
+      "features": ["Engineer coordination", "Rebar and mesh placement", "Precision elevations", "Cure guidance"],
+      "processSteps": ["Excavate and compact", "Set forms and reinforcement", "Pour with weather timing", "Finish, cut joints, and cure"],
+      "aftercare": ["Limit traffic during cure window", "Monitor control joints", "Review seal option if exposed"],
+      "category": "Structural"
+    },
+    {
+      "id": "driveways",
+      "icon": "route",
+      "name": "Driveways",
+      "price": "Starting at $14 / sq ft",
+      "description": "Custom driveways shaped for curb presence, runoff control, and daily durability under vehicle load.",
+      "imageUrl": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Long brushed concrete driveway at a modern home",
+      "features": ["Apron transitions", "Slope planning", "Broom or exposed aggregate finish", "Expansion detailing"],
+      "processSteps": ["Confirm access and grading", "Prep base and edges", "Pour and texture", "Joint and cure"],
+      "aftercare": ["Avoid turning tires early", "Rinse de-icing residue quickly", "Reseal as recommended"],
+      "category": "Exterior"
+    },
+    {
+      "id": "patios",
+      "icon": "trees",
+      "name": "Patios",
+      "price": "Starting at $15 / sq ft",
+      "description": "Outdoor living surfaces tuned for furniture layouts, circulation, drainage, and visual cohesion with the home.",
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Concrete patio adjacent to a pool and outdoor lounge",
+      "features": ["Integrated step planning", "Fire pit zones", "Matte or decorative finish", "Drainage-conscious layout"],
+      "processSteps": ["Map furniture and circulation", "Set elevations", "Pour and detail edges", "Seal for finish type"],
+      "aftercare": ["Protect from heavy planters early", "Use finish-safe cleaners", "Inspect sealer annually"],
+      "category": "Exterior"
+    },
+    {
+      "id": "decorative",
+      "icon": "swatch-book",
+      "name": "Decorative Concrete",
+      "price": "Starting at $18 / sq ft",
+      "description": "Stamped, scored, stained, or exposed aggregate work that adds texture without losing structural integrity.",
+      "imageUrl": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Decorative concrete pool surround with scoring",
+      "features": ["Pattern selection", "Color wash options", "Scoring layouts", "Texture and seal pairing"],
+      "processSteps": ["Select finish language", "Mock up tone and texture", "Pour with finish timing", "Seal after proper cure"],
+      "aftercare": ["Use non-abrasive cleaning", "Recoat sealer by wear level", "Address stains early"],
+      "category": "Decorative"
+    },
+    {
+      "id": "commercial",
+      "icon": "warehouse",
+      "name": "Commercial Flatwork",
+      "price": "Starting at $17 / sq ft",
+      "description": "Entrances, walkways, service aprons, and public-facing flatwork delivered with schedule discipline and code-aware detailing.",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+      "imageAlt": "Commercial flatwork at a geometric office entry",
+      "features": ["ADA transitions", "Heavy-use surfaces", "Phased scheduling", "Site safety planning"],
+      "processSteps": ["Coordinate access and phasing", "Prep and reinforce", "Pour to specification", "Document cure and turnover"],
+      "aftercare": ["Confirm traffic timeline", "Maintain joints", "Schedule seal maintenance when specified"],
+      "category": "Commercial"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-1",
+      "customerName": "Avery Thompson",
+      "serviceType": "Driveways",
+      "date": "2026-02-08",
+      "rating": 5,
+      "text": "Every step felt deliberate. The team corrected drainage issues we did not catch and still delivered a driveway that looks incredibly clean.",
+      "photoUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+      "photoAlt": "Portrait of a satisfied driveway client"
+    },
+    {
+      "id": "review-2",
+      "customerName": "Naomi Chen",
+      "serviceType": "Patios",
+      "date": "2026-01-19",
+      "rating": 5,
+      "text": "They translated a loose Pinterest board into a patio that actually fits the house. Great pacing, zero confusion, beautiful finish.",
+      "photoUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
+      "photoAlt": "Portrait of a patio client"
+    },
+    {
+      "id": "review-3",
+      "customerName": "Marcus Bell",
+      "serviceType": "Commercial",
+      "date": "2025-12-04",
+      "rating": 4,
+      "text": "Clean coordination with our GC and no surprises on phasing. The entrance slab and walkways came out strong and sharp.",
+      "photoUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+      "photoAlt": "Portrait of a commercial client"
+    },
+    {
+      "id": "review-4",
+      "customerName": "Selena Ortiz",
+      "serviceType": "Decorative",
+      "date": "2025-11-14",
+      "rating": 5,
+      "text": "Stamped finish looked refined, not fake. They talked honestly about maintenance and the result still feels understated months later.",
+      "photoUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80",
+      "photoAlt": "Portrait of a decorative concrete client"
+    },
+    {
+      "id": "review-5",
+      "customerName": "Landon Price",
+      "serviceType": "Foundations",
+      "date": "2025-10-06",
+      "rating": 5,
+      "text": "Strong communication with our builder, excellent prep, and a slab inspection that passed without drama.",
+      "photoUrl": "https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=400&q=80",
+      "photoAlt": "Portrait of a foundation client"
+    },
+    {
+      "id": "review-6",
+      "customerName": "Priya Kapoor",
+      "serviceType": "Driveways",
+      "date": "2025-09-18",
+      "rating": 5,
+      "text": "The team was early, organized, and surprisingly design-aware. Even the joint layout looks intentional.",
+      "photoUrl": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=400&q=80",
+      "photoAlt": "Portrait of a driveway client smiling"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How early should we contact you before a project starts?",
+      "answer": "Four to eight weeks ahead is ideal for residential work. Larger commercial scopes may need longer sequencing."
+    },
+    {
+      "question": "Do you handle decorative finishes and structural work?",
+      "answer": "Yes. We manage both foundational systems and finish-driven exterior work, which helps keep detailing coherent."
+    },
+    {
+      "question": "Can the project be estimated from plans or photos?",
+      "answer": "Usually yes for an initial budget range. Final pricing is confirmed after site review and scope validation."
+    },
+    {
+      "question": "What affects the final installation timeline most?",
+      "answer": "Weather, access, grade correction, reinforcement requirements, and finish complexity have the biggest impact."
+    }
+  ]
+}

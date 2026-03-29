@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #f4f1eb;
+  --foreground: #171513;
+  --muted: #5e5952;
+  --panel: rgba(255, 252, 245, 0.82);
+  --base: #ebe6dd;
+  --brand: #ffb5a0;
+  --brand-soft: rgba(255, 181, 160, 0.16);
+  --moss: #aacfb4;
+  --ink: #3c1003;
+  --shadow: 0 24px 60px rgba(13, 13, 13, 0.12);
+}
+
+.dark {
+  --background: #131313;
+  --foreground: #ebe5df;
+  --muted: #bbb3a9;
+  --panel: rgba(33, 33, 32, 0.8);
+  --base: #1c1b1b;
+  --brand: #ffb5a0;
+  --brand-soft: rgba(255, 181, 160, 0.16);
+  --moss: #aacfb4;
+  --ink: #55210f;
+  --shadow: 0 28px 70px rgba(0, 0, 0, 0.35);
+}
+
+@theme inline {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-panel: var(--panel);
+  --color-base: var(--base);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-moss: var(--moss);
+  --color-ink: var(--ink);
+  --shadow-ambient: var(--shadow);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: "Manrope", sans-serif;
+  }
+
+  a,
+  button,
+  input,
+  textarea {
+    transition:
+      background-color 180ms ease,
+      color 180ms ease,
+      border-color 180ms ease,
+      fill 180ms ease,
+      stroke 180ms ease,
+      opacity 180ms ease,
+      box-shadow 180ms ease,
+      transform 180ms ease;
+  }
+
+  .theme-changing,
+  .theme-changing a,
+  .theme-changing button,
+  .theme-changing input,
+  .theme-changing textarea,
+  .theme-changing main,
+  .theme-changing header,
+  .theme-changing footer,
+  .theme-changing section,
+  .theme-changing article,
+  .theme-changing div {
+    transition:
+      background-color 500ms ease,
+      color 500ms ease,
+      border-color 500ms ease,
+      fill 500ms ease,
+      stroke 500ms ease,
+      box-shadow 500ms ease;
+  }
+
+  ::selection {
+    background: var(--brand);
+    color: var(--ink);
+  }
+}
+
+@layer components {
+  .noise {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='a'%3E%3CfeTurbulence baseFrequency='.65' numOctaves='3' stitchTiles='stitch' type='fractalNoise'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23a)' opacity='.18'/%3E%3C/svg%3E");
+  }
+
+  .motion-surface {
+    will-change: transform, opacity;
+    transform: translateZ(0);
+  }
+
+  .section-kicker {
+    color: var(--brand);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+  }
+}
